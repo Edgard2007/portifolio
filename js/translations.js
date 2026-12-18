@@ -112,7 +112,7 @@ export const translations = {
                         "Site de e-commerce para a empresa TwentyTwo Imports, com dashboard de administração, catálogo de produtos e sistema de checkout.",
                     tags: ["React", "Typescript", "Supabase"],
                     category: "web",
-                    url: "https://twentytwoimports.com.br",
+                    url: "https://twenty-two-legado.vercel.app/",
                 },
                 {
                     title: "Fartura - GS",
@@ -307,7 +307,7 @@ export const translations = {
                         "E-commerce site for TwentyTwo Imports, featuring an administration dashboard, product catalog, and checkout system.",
                     tags: ["React", "Typescript", "Supabase"],
                     category: "web",
-                    url: "https://twentytwoimports.com.br/",
+                    url: "https://twenty-two-legado.vercel.app/",
                 },                
                 {
                     title: "Fartura - GS",
@@ -502,7 +502,7 @@ export const translations = {
                         "E-Commerce-Website für das Unternehmen TwentyTwo Imports mit Verwaltungs-Dashboard, Produktkatalog und Checkout-System.",
                     tags: ["React", "Typescript", "Supabase"],
                     category: "web",
-                    url: "https://twentytwoimports.com.br/",
+                    url: "https://twenty-two-legado.vercel.app/",
                 },
                 {
                     title: "Fartura - GS",
