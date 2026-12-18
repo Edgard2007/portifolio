@@ -44,9 +44,8 @@ export const translations = {
             name: "Edgard Costa",
             roles: [
                 "Engenheiro de Software",
-                "Engenharia de IA",
-                "Desenvolvedor Full Stack",
-                "Entusiasta de Astrofísica",
+                "Analista de Sistemas",
+                "Desenvolvedor",
             ],
             description:
                 "Curto entender como as coisas funcionam por dentro, seja um sistema em produção ou uma estrela colapsando. Escrevo código com essa mesma lógica: primeiro entender, depois construir.",
