@@ -45,7 +45,7 @@ export const translations = {
             roles: [
                 "Engenheiro de Software",
                 "Analista de Sistemas",
-                "Desenvolvedor",
+                "Desenvolvedor de Sistemas",
             ],
             description:
                 "Curto entender como as coisas funcionam por dentro, seja um sistema em produção ou uma estrela colapsando. Escrevo código com essa mesma lógica: primeiro entender, depois construir.",
@@ -56,13 +56,13 @@ export const translations = {
         about: {
             eyebrow: "Sobre mim",
             title: "Engenharia no dia a dia, astrofísica nas horas vagas",
-            p1: "Sou desenvolvedor full stack. A maior parte do meu tempo fica entre back-end e arquitetura, mas gosto de acompanhar o projeto até a interface. Ultimamente tenho testado bastante IA generativa em cenário real, não só em protótipo de fim de semana.",
-            p2: "Fora do código, estudo Astrofísica por conta própria. Mecânica orbital, formação estelar, esse tipo de coisa. Não tem relação direta com o trabalho, é curiosidade mesmo. Mas ajuda a treinar paciência com problema que não tem solução óbvia de cara.",
-            p3: "Nos últimos meses o foco tem sido fechar lacuna de fundamentos que a faculdade ainda não cobriu, e testar IA generativa sem pressa, mas sem parar.",
+            p1: "Sou desenvolvedor full stack, formado em Desenvolvimento de Sistemas na ETEC. A maior parte do meu tempo fica entre back-end e arquitetura, mas gosto de acompanhar o projeto até a interface. Ultimamente tenho testado bastante IA generativa em cenário real, não só em protótipo de fim de semana.",
+            p2: "Fora do código, estudo Astrofísica por curiosidade e por adorar o tema, além de ser guitarista nas horas vagas(quando elas existem)",
+            p3: "Meu foco atual é desenvolver minhas habilidades, programar e resolver problemas do meu dia a dia, sempre pensando na solução de maior qualidade",
             stats: [
                 { value: "2+", label: "Anos estudando Engenharia de Software" },
                 { value: "6+", label: "Tecnologias em uso ativo" },
-                { value: "∞", label: "Curiosidade por IA e Astrofísica" },
+                { value: "4+", label: "Programando" },
             ],
         },
         education: {
